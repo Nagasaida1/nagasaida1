@@ -42,7 +42,7 @@ Selected production and personal projects demonstrating full-stack development, 
 
 ## Selected Projects
 
-| Project | Stack | Links |
+| Project | Stack | Links | 
 |---|---|---|
 | **Expense Tracker** | Django · MySQL · JS | [GitHub](https://github.com/Nagasaida1/Expense-Tracker) |
 | **YouTube Downloader** | FastAPI · Python | [GitHub](https://github.com/Nagasaida1/YouTube-video-downloader) |
