@@ -1,91 +1,52 @@
-<h2>Velpula Naga Saida</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" alt="Naga Saida, Software Developer. Web, mobile and APIs." width="100%">
+</picture>
 
-**Software Engineer** · Full Stack Development · React · Node.js · TypeScript · Django · PostgreSQL · Python
+I build web and mobile products end to end, from the database to the interface. Right now I'm a Software Developer at **Country Club Hospitality & Holidays** in Hyderabad, India. I've been shipping production software since March 2025.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nagasaidaportfolio.netlify.app-0A66C2?style=flat-square)](https://nagasaidaportfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-naga--saida--velpula-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/naga-saida-velpula-964340275/)
-[![Email](https://img.shields.io/badge/Email-nagasaidavelpula1704@gmail.com-D93025?style=flat-square&logo=gmail)](mailto:nagasaidavelpula1704@gmail.com)
+**[Portfolio](https://nagasaida.netlify.app/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/nagasaidavelpula/)** &nbsp;·&nbsp; **[work.nagasaidavelpula@gmail.com](mailto:work.nagasaidavelpula@gmail.com)**
 
----
+## Selected work
 
-## About
+Client and company code is private, so these link to the live sites where my work is still running.
 
-Full Stack Developer with 1 year of production experience building real estate and enterprise web platforms. Shipped features used by real users across property listing, 3D product showcase, immigration consulting, and dairy e-commerce domains.
+| Project | What I built |
+| :-- | :-- |
+| **[Country Club India](https://countryclubindia.net/)** | New company website covering clubs, resorts, memberships and investor relations. Reads live venue data from the existing PHP admin API, so the operations team kept its workflow.<br><sub>Next.js 16, React 19, TypeScript, Tailwind</sub> |
+| **[Okāti](https://okati.one/)** | Boutique hotel website with a WebGL hero, a page for each room and direct booking. Old links redirect to the new pages.<br><sub>Next.js 16, Three.js, GSAP</sub> |
+| **LakePass** | Boat rental booking and fleet platform: web dashboard, API and mobile app, with real-time updates and split payouts to marina owners.<br><sub>React, Node.js, PostgreSQL, Expo, Stripe Connect, Socket.IO</sub> |
+| **UrgentSales** | Property listing platform with 50+ REST APIs and 25+ database tables.<br><sub>React, TypeScript, Node.js, Express, PostgreSQL</sub> |
+| **[OorV Dairy & Farms](https://oorvdairy.com/)** | Brand and product website for a farm-to-home dairy business.<br><sub>React, Vite, Tailwind, Framer Motion</sub> |
 
-Currently focused on system design, cloud infrastructure, backend engineering, and scalable web applications.
+[See all 11 projects on my portfolio →](https://nagasaida.netlify.app/)
 
-- **Open to:** Full Stack, Backend, or Frontend SWE roles
+## Code you can read
 
----
+| Repository | What it shows |
+| :-- | :-- |
+| **[securin-recipes](https://github.com/Nagasaida1/securin-recipes)** | Full-stack recipe search: paginated Express API, PostgreSQL with JSONB and trigram indexes, React and Material UI front end. |
+| **[party-menu-app](https://github.com/Nagasaida1/party-menu-app)** | React app for planning a party menu, with search, veg and non-veg filters, and dish selection. |
+| **[Expense-Tracker](https://github.com/Nagasaida1/Expense-Tracker)** | Django and MySQL app for recording, categorising and charting expenses. |
 
 ## Experience
 
-### Full Stack Developer | RNR Systems India
-*Mar 2025 – Apr 2026*
+- **Country Club Hospitality & Holidays**: Software Developer, Oct 2026 – present
+- **Persist Ventures**: Full Stack Product Engineer (remote, contract), from Jun 2026
+- **RNR Systems India**: Web Developer, then Full Stack Developer, Mar 2025 – Apr 2026
+  - Built the UrgentSales property platform: 50+ REST APIs, 25+ PostgreSQL tables and 12 responsive screens
+  - Built a 3D product showcase with Three.js, GSAP and Framer Motion, using 15+ reusable React components
+  - Added email lead capture with Nodemailer
 
-**UrgentSales.in** · Real Estate Platform
+## Tools I work with
 
-- Architected a full-stack property listing platform handling **200+ active listings**
-- Built **50+ REST APIs** using Node.js + Express serving search, filtering, and property management
-- Designed **25+ PostgreSQL tables** with optimized queries; reduced load time via lazy loading and API batching
-- Delivered **12 responsive screens** built with React + TypeScript + Vite
-
-**RNR Product Showcase** · 3D Enterprise Platform
-
-- Built a **Three.js + GSAP + Framer Motion** interactive 3D product experience
-- Developed **15+ reusable React components** used across the full platform
-- Integrated SMTP email flows via Nodemailer for lead capture
-
----
-
-Selected production and personal projects demonstrating full-stack development, backend engineering, and modern frontend architecture.
-
-## Selected Projects
-
-| Project | Stack | Links | 
-|---|---|---|
-| **Expense Tracker** | Django · MySQL · JS | [GitHub](https://github.com/Nagasaida1/Expense-Tracker) |
-| **YouTube Downloader** | FastAPI · Python | [GitHub](https://github.com/Nagasaida1/YouTube-video-downloader) |
-| **OorV Dairy & Farms** | React · Vite · Tailwind | [Live](https://oorvdairy.com/) |
-| **Viishv Immigration** | React · Vite · Framer Motion | [Live](https://viishvimmigration.com/) |
-| **ISHWIC Corporate** | React · Vite · Tailwind | [Live](https://ishwicgroup.com/) |
+- **Languages:** JavaScript, TypeScript, Python, SQL
+- **Front end:** React, Next.js, TypeScript, Tailwind CSS, Three.js, GSAP
+- **Back end:** Node.js, Express, Django, FastAPI, REST, WebSockets
+- **Mobile:** React Native, Expo, Flutter
+- **Data:** PostgreSQL, MySQL, MongoDB, Prisma
+- **Services:** Stripe, Clerk, Cloudinary, Twilio, Supabase, Vercel, Railway
 
 ---
 
-## Tech Stack
-
-```
-Languages      Python · JavaScript · TypeScript · SQL
-Frontend       React · Tailwind CSS · Three.js · GSAP · Framer Motion
-Backend        Node.js · Express · Django · FastAPI
-Databases      PostgreSQL · MySQL · MongoDB
-Tools          Git · Postman · Vite · Power BI
-Learning       Docker · AWS (EC2, S3) · CI/CD
-```
-
----
-
-## GitHub Analytics
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nagasaida1&show_icons=true&theme=default&hide_border=true&hide_title=true&count_private=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagasaida1&layout=compact&theme=default&hide_border=true&hide_title=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nagasaida1&hide_border=true"/>
-</p>
-
----
-
-## Education
-
-**B.Tech — Computer Science & Engineering**  
-Mandava Institute of Engineering and Technology · CGPA 7.33 · 2024
-
----
-
-## Profiles
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Naga__saida1-orange?style=flat-square&logo=leetcode)](https://leetcode.com/u/Naga_saida1/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-nagasaidavelpul2-2EC866?style=flat-square&logo=hackerrank)](https://www.hackerrank.com/profile/nagasaidavelpul2)
+Have a product in mind? [Send me an email](mailto:work.nagasaidavelpula@gmail.com). You can also find me on [LeetCode](https://leetcode.com/u/Naga_saida1/) and [HackerRank](https://www.hackerrank.com/profile/nagasaidavelpul2).
