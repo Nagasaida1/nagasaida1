@@ -6,6 +6,12 @@
 <a href="mailto:work.nagasaidavelpula@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email me"></a>
 </p>
 
+<p align="center">
+<a href="https://leetcode.com/u/Naga_saida1/"><img src="https://img.shields.io/badge/LeetCode-Naga__saida1-2563EB?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0F172A" alt="LeetCode"></a>
+<a href="https://www.hackerrank.com/profile/nagasaidavelpul2"><img src="https://img.shields.io/badge/HackerRank-nagasaidavelpul2-2563EB?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0F172A" alt="HackerRank"></a>
+<img src="https://komarev.com/ghpvc/?username=Nagasaida1&color=2563EB&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views">
+</p>
+
 I'm a Software Developer at **Country Club Hospitality & Holidays** in Hyderabad, India. I've been shipping production software since March 2025, across hospitality, real estate and booking platforms.
 
 ## Selected work
@@ -74,6 +80,14 @@ Client and company code is private. [See all 11 projects on my portfolio →](ht
 <img src="./assets/tech/stripe.svg" width="82" alt="Stripe">
 <img src="./assets/tech/supabase.svg" width="82" alt="Supabase">
 
+## GitHub activity
+
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nagasaida1&theme=algolia" width="100%" alt="Contribution graph for the last year">
+<img src="https://streak-stats.demolab.com?user=Nagasaida1&background=050F2C&border=1E3A8A&stroke=1E3A8A&ring=2563EB&fire=60A5FA&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8&border_radius=6&card_height=170" width="61%" alt="Total contributions, current streak and longest streak">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nagasaida1&layout=compact&langs_count=6&hide=hack,java&bg_color=050F2C&title_color=60A5FA&text_color=CBD5E1&border_color=1E3A8A&border_radius=6" width="37%" alt="Most used languages">
+</p>
+
 ## Experience
 
 **Country Club Hospitality & Holidays** · Software Developer<br>
@@ -97,5 +111,3 @@ Client and company code is private. [See all 11 projects on my portfolio →](ht
 - **[securin-recipes](https://github.com/Nagasaida1/securin-recipes)**: full-stack recipe search with an Express API, PostgreSQL trigram indexes and a React front end
 - **[party-menu-app](https://github.com/Nagasaida1/party-menu-app)**: React app for planning a party menu, with search and veg or non-veg filters
 - **[Expense-Tracker](https://github.com/Nagasaida1/Expense-Tracker)**: Django and MySQL app for recording and charting expenses
-
-You can also find me on [LeetCode](https://leetcode.com/u/Naga_saida1/) and [HackerRank](https://www.hackerrank.com/profile/nagasaidavelpul2).
