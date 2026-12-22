@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-<a href="https://leetcode.com/u/Naga_saida1/"><img src="https://img.shields.io/badge/LeetCode-Naga__saida1-2563EB?style=flat-square&logo=leetcode&logoColor=white&labelColor=0F172A" alt="LeetCode"></a>
-<a href="https://www.hackerrank.com/profile/nagasaidavelpul2"><img src="https://img.shields.io/badge/HackerRank-nagasaidavelpul2-2563EB?style=flat-square&logo=hackerrank&logoColor=white&labelColor=0F172A" alt="HackerRank"></a>
+<a href="https://leetcode.com/u/Naga_saida1/"><img src="https://img.shields.io/badge/LeetCode-Naga__saida1-2563EB?style=flat-square&logo=leetcode&logoColor=white&labelColor=1E40AF" alt="LeetCode"></a>
+<a href="https://www.hackerrank.com/profile/nagasaidavelpul2"><img src="https://img.shields.io/badge/HackerRank-nagasaidavelpul2-2563EB?style=flat-square&logo=hackerrank&logoColor=white&labelColor=1E40AF" alt="HackerRank"></a>
 <img src="https://komarev.com/ghpvc/?username=Nagasaida1&color=2563EB&style=flat-square&label=Profile+views" alt="Profile views">
 </p>
 
@@ -67,20 +67,20 @@ Client and company code is private. [See all 11 projects on my portfolio →](ht
 
 <table>
 <tr>
-<td><sub><b>Front end</b></sub></td>
-<td><img src="./assets/tech/react.svg" height="28" alt="React"> <img src="./assets/tech/nextjs.svg" height="28" alt="Next.js"> <img src="./assets/tech/typescript.svg" height="28" alt="TypeScript"> <img src="./assets/tech/tailwind.svg" height="28" alt="Tailwind"> <img src="./assets/tech/threejs.svg" height="28" alt="Three.js"> <img src="./assets/tech/gsap.svg" height="28" alt="GSAP"></td>
+<td><sub><b>Front end</b></sub><br>
+<img src="./assets/tech/react.svg" height="26" alt="React"> <img src="./assets/tech/nextjs.svg" height="26" alt="Next.js"> <img src="./assets/tech/typescript.svg" height="26" alt="TypeScript"> <img src="./assets/tech/tailwind.svg" height="26" alt="Tailwind"> <img src="./assets/tech/threejs.svg" height="26" alt="Three.js"> <img src="./assets/tech/gsap.svg" height="26" alt="GSAP"></td>
 </tr>
 <tr>
-<td><sub><b>Back end</b></sub></td>
-<td><img src="./assets/tech/nodejs.svg" height="28" alt="Node.js"> <img src="./assets/tech/express.svg" height="28" alt="Express"> <img src="./assets/tech/python.svg" height="28" alt="Python"> <img src="./assets/tech/django.svg" height="28" alt="Django"> <img src="./assets/tech/fastapi.svg" height="28" alt="FastAPI"> <img src="./assets/tech/socketio.svg" height="28" alt="Socket.IO"></td>
+<td><sub><b>Back end</b></sub><br>
+<img src="./assets/tech/nodejs.svg" height="26" alt="Node.js"> <img src="./assets/tech/express.svg" height="26" alt="Express"> <img src="./assets/tech/python.svg" height="26" alt="Python"> <img src="./assets/tech/django.svg" height="26" alt="Django"> <img src="./assets/tech/fastapi.svg" height="26" alt="FastAPI"> <img src="./assets/tech/socketio.svg" height="26" alt="Socket.IO"></td>
 </tr>
 <tr>
-<td><sub><b>Mobile and data</b></sub></td>
-<td><img src="./assets/tech/flutter.svg" height="28" alt="Flutter"> <img src="./assets/tech/expo.svg" height="28" alt="Expo"> <img src="./assets/tech/postgresql.svg" height="28" alt="PostgreSQL"> <img src="./assets/tech/mysql.svg" height="28" alt="MySQL"> <img src="./assets/tech/mongodb.svg" height="28" alt="MongoDB"> <img src="./assets/tech/prisma.svg" height="28" alt="Prisma"></td>
+<td><sub><b>Mobile and data</b></sub><br>
+<img src="./assets/tech/flutter.svg" height="26" alt="Flutter"> <img src="./assets/tech/expo.svg" height="26" alt="Expo"> <img src="./assets/tech/postgresql.svg" height="26" alt="PostgreSQL"> <img src="./assets/tech/mysql.svg" height="26" alt="MySQL"> <img src="./assets/tech/mongodb.svg" height="26" alt="MongoDB"> <img src="./assets/tech/prisma.svg" height="26" alt="Prisma"></td>
 </tr>
 <tr>
-<td><sub><b>Services and tools</b></sub></td>
-<td><img src="./assets/tech/stripe.svg" height="28" alt="Stripe"> <img src="./assets/tech/supabase.svg" height="28" alt="Supabase"> <img src="./assets/tech/vercel.svg" height="28" alt="Vercel"> <img src="./assets/tech/cloudinary.svg" height="28" alt="Cloudinary"> <img src="./assets/tech/git.svg" height="28" alt="Git"> <img src="./assets/tech/postman.svg" height="28" alt="Postman"></td>
+<td><sub><b>Services and tools</b></sub><br>
+<img src="./assets/tech/stripe.svg" height="26" alt="Stripe"> <img src="./assets/tech/supabase.svg" height="26" alt="Supabase"> <img src="./assets/tech/vercel.svg" height="26" alt="Vercel"> <img src="./assets/tech/cloudinary.svg" height="26" alt="Cloudinary"> <img src="./assets/tech/git.svg" height="26" alt="Git"> <img src="./assets/tech/postman.svg" height="26" alt="Postman"></td>
 </tr>
 </table>
 
@@ -95,20 +95,20 @@ Client and company code is private. [See all 11 projects on my portfolio →](ht
 ### GitHub overview
 
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nagasaida1&theme=algolia" width="40%" alt="Top languages by repository">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nagasaida1&theme=algolia&utcOffset=5.5" width="40%" alt="Commits by hour of the day">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nagasaida1&theme=github" width="40%" alt="Top languages by repository">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nagasaida1&theme=github&utcOffset=5.5" width="40%" alt="Commits by hour of the day">
 </p>
 
 ### Contribution activity
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Nagasaida1&background=050F2C&border=1E3A8A&stroke=1E3A8A&ring=2563EB&fire=60A5FA&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8&border_radius=6&card_height=170" width="60%" alt="Total contributions, current streak and longest streak">
+<img src="https://streak-stats.demolab.com?user=Nagasaida1&background=20,1D4ED8,0EA5E9&border=0000&stroke=FFFFFF55&ring=FBBF24&fire=FBBF24&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FDE68A&sideLabels=FFFFFF&dates=DBEAFE&border_radius=12&card_height=170" width="70%" alt="Total contributions, current streak and longest streak">
 </p>
 
 ### GitHub achievements
 
 <p align="center">
-<img src="https://github-trophies.vercel.app/?username=Nagasaida1&theme=algolia&column=5&row=1&no-frame=true&margin-w=8" width="80%" alt="GitHub trophies">
+<img src="https://github-trophies.vercel.app/?username=Nagasaida1&theme=flat&column=5&row=1&margin-w=8" width="80%" alt="GitHub trophies">
 </p>
 
 ### Code you can read
