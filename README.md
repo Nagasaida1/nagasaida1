@@ -1,4 +1,9 @@
-<img src="./assets/hero.svg" width="100%" alt="Naga Saida, Software Developer. Web and mobile products, built from the database to the interface.">
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
+<img src="./assets/name-light.svg" width="85%" alt="Naga Saida">
+</picture>
+</p>
 
 <p align="center">
 <a href="https://nagasaida.netlify.app/"><img src="./assets/btn-portfolio.svg" height="32" alt="View portfolio"></a>
